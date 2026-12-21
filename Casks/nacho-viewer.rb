@@ -1,10 +1,10 @@
 # Template for Casks/nacho-viewer.rb in nuncaeslupus/homebrew-tap (S-4 T8).
-# channels.yml fills 0.1.10, 7cfa87d54457e229b82b5768df0b411f388d09b614c500044d8c023db18c9fd8 and Nacho.Viewer_0.1.10_universal.dmg (the Release asset's name) for each release.
+# channels.yml fills 0.1.11, 4ddfe9e9d1e6f2a68b8f9fcc256abc6c3935e10770561cb3ac1beec7d50fb340 and Nacho.Viewer_0.1.11_universal.dmg (the Release asset's name) for each release.
 cask "nacho-viewer" do
-  version "0.1.10"
-  sha256 "7cfa87d54457e229b82b5768df0b411f388d09b614c500044d8c023db18c9fd8"
+  version "0.1.11"
+  sha256 "4ddfe9e9d1e6f2a68b8f9fcc256abc6c3935e10770561cb3ac1beec7d50fb340"
 
-  url "https://github.com/nuncaeslupus/nacho-viewer/releases/download/v#{version}/Nacho.Viewer_0.1.10_universal.dmg"
+  url "https://github.com/nuncaeslupus/nacho-viewer/releases/download/v#{version}/Nacho.Viewer_0.1.11_universal.dmg"
   name "Nacho Viewer"
   desc "Markdown viewer"
   homepage "https://github.com/nuncaeslupus/nacho-viewer"
